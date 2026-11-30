@@ -15,7 +15,7 @@ public class FunRestController {
     public String displayWelcomeMessage() {
         return
             new StringBuilder(appWelcomeMessage)
-                .append("<BR>---------------------------------------------------------------------------------------")
+                .append("<BR>---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------")
                 .append("<BR>========== Refer core package ==============")
                 .append("<BR>- Basic overview.")
                 .append("<BR>- Dev tools jar Demo - It helps in deploying the changed code by restarting server automatically.")
@@ -34,10 +34,10 @@ public class FunRestController {
                 .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * request, session, websocket - Scoped to an Http request/session/servlet context/websocket. Eg: BeanScopeExample")
                 .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; * NOTE: Bean LifeCycle few methods - @PostConstruct, @PreDestroy (Eg SwimCoach.java). For Bean with Prototy scope @PreDestroy is NA.")
                 .append("<BR>- @Configuration - Eg: ConfigBeanExample, SportsConfig. Helps in creating the bean")
-                .append("<BR>---------------------------------------------------------------------------------------")
+                .append("<BR>---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------")
                 .append("<BR>========== Refer hibernateExample package ==============")
                 .append("<BR>- JPA and basic CRUD functionality")
-                .append("<BR>---------------------------------------------------------------------------------------")
+                .append("<BR>---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------")
                 .append("<BR>========== Refer restCrud package ==============")
                 .append("<BR>- @RestController, @RequestMapping : StudentRestController")
                 .append("<BR>- Exception Handling.")
@@ -51,6 +51,11 @@ public class FunRestController {
                 .append("<BR>- Spring Swagger - Add dependency springdoc-openapi-starter-webmvc-ui in pom.xml. It will expose the swagger UI at /swagger-ui.html. Eg: http://localhost:7070/mycoolapp/swagger-ui/index.html")
                 .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; To check swagger docs in JSON use - http://localhost:7070/mycoolapp/v3/api-docs  here v3 is jar version")
                 .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; To check swagger docs in yaml use - http://localhost:7070/mycoolapp/v3/api-docs.yaml  here v3 is jar version")
+                .append("<BR>---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------")
+                .append("<BR>========== Refer restsecurity/security package ==============")
+                .append("<BR>- Spring Rest Security - Add dependency spring-boot-starter-security in pom.xml.")
+                .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; @Bean InMemoryUserDetailsManager - Eg: DemoSecurityConfig")
+                .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; @Bean SecurityFilterChain - Eg: DemoSecurityConfig. Incase you want HTTP Methods or URLs are accessed based on roles")
                 .toString();
     }
     
