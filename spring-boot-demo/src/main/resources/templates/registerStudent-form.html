@@ -1,0 +1,15 @@
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>Register Student</title>
+        <link rel="stylesheet" th:href="@{/css/demo.css}"/>
+    </head>
+    <body>
+        <form th:action="@{/registerStudent}" method="POST" th:object="${student}">
+            First Name: <input type="text" th:field="*{firstName}" placeHolder="Enter first name"/>
+            <br>
+            Last Name : <input type="text" th:field="*{lastName}" placeHolder="Enter last name"/>
+            <br>
+            <button type="submit">Register</button>
+        </form>
+    </body>
+</html>

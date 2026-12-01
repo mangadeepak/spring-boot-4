@@ -1,0 +1,10 @@
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>Welcome - ThymeleafDemo</title>
+        <link rel="stylesheet" th:href="@{/css/demo.css}"
+    </head>
+    <body class="welcomeMessage">
+        <h1>Welcome to SpringBoot MVC Application</h1>
+        <p>The current date and time is: <span th:text="${dateNTime}"></span></p>
+    </body>
+</html>

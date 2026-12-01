@@ -1,0 +1,13 @@
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>Register Student - Confirmation</title>
+        <link rel="stylesheet" th:href="@{/css/demo.css}" />
+    </head>
+    <body>
+        Following student is confirmed: <span th:text="${student.firstName} + ' ' + ${student.lastName}"/>
+        <br>
+        <br>
+        <span th:text="${welcomeMessage}"/>
+    </body>
+
+</html>

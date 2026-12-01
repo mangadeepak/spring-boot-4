@@ -56,6 +56,13 @@ public class FunRestController {
                 .append("<BR>- Spring Rest Security - Add dependency spring-boot-starter-security in pom.xml.")
                 .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; @Bean InMemoryUserDetailsManager - Eg: DemoSecurityConfig")
                 .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; @Bean SecurityFilterChain - Eg: DemoSecurityConfig. Incase you want HTTP Methods or URLs are accessed based on roles")
+                .append("<BR>---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------")
+                .append("<BR>========== Refer springmvc package ==============")
+                .append("<BR>- Spring Rest Security - Add dependency sspring-boot-starter-webmvc, spring-boot-starter-thymeleaf,  in pom.xml.")
+                .append("<BR>- @Controller, @RequestMapping, @Model, @RequestParam - Refer WelcomeController and HelloWorldController")
+                .append("<BR>- Bind csv to view, show request param data, show model data - Refer welcome.html, helloWorld-form.html, helloWorld-result.html.")
+                .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NOTE: in html if you use method='GET' then all params will be appended to URL and visible in browser. If you use method='POST' then params will not be visible in URL")
+                .append("<BR>- Binding form data to model - Refer StudentController.java")
                 .toString();
     }
     

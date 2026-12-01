@@ -66,6 +66,7 @@ public class DemoSecurityConfig {
                         .requestMatchers(HttpMethod.POST, "/api/employees/**").hasRole("MANAGER")
                         .requestMatchers(HttpMethod.DELETE, "/api/employees/**").hasRole("ADMIN")
                         .requestMatchers(HttpMethod.DELETE, "/api/employees/**").hasRole("MANAGER")
+                        .requestMatchers(HttpMethod.POST, "/**").hasRole("EMPLOYEE")
                         
         );
         http.httpBasic(Customizer.withDefaults());

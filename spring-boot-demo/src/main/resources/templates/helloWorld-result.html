@@ -1,0 +1,13 @@
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>Hello World Form - ThymeleafDemo</title>
+        <link rel="stylesheet" th:href="@{/css/demo.css}" />
+    </head>
+    <body>
+        Student Name: <span th:text="${param.studentName}"/>
+        <br>
+        <br>
+        <span th:text="${welcomeMessage}"/>
+    </body>
+
+</html>
