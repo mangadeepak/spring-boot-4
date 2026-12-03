@@ -4,10 +4,42 @@
         <link rel="stylesheet" th:href="@{/css/demo.css}" />
     </head>
     <body>
-        Following student is confirmed: <span th:text="${student.firstName} + ' ' + ${student.lastName}"/>
-        <br>
-        <br>
         <span th:text="${welcomeMessage}"/>
+        <h2>Student Confirmation</h2> 
+        <table>
+            <tr>
+                <td style="border: 1px solid black; border-collapse: collapse;">First Name:</td>
+                <td style="border: 1px solid black; border-collapse: collapse;"><span th:text="${student.firstName}"/></td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black; border-collapse: collapse;">Last Name:</td>
+                <td style="border: 1px solid black; border-collapse: collapse;"><span th:text="${student.lastName}"/></td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black; border-collapse: collapse;">Postal Code:</td>
+                <td style="border: 1px solid black; border-collapse: collapse;"><span th:text="${student.postalCode}"/></td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black; border-collapse: collapse;">Country:</td>
+                <td style="border: 1px solid black; border-collapse: collapse;"><span th:text="${student.country}"/></td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black; border-collapse: collapse;">Favourite Programming Language:</td>
+                <td style="border: 1px solid black; border-collapse: collapse;"><span th:text="${student.favouriteProgrammingLanguage}"/></td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black; border-collapse: collapse;">Favourite Operating Systems:</td>
+                <td style="border: 1px solid black; border-collapse: collapse;">
+                    <ui>
+                        <li th:each="tmpOS : ${student.operatingSystems}" th:text="${tmpOS}"/>
+                    </ui>
+                </td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid black; border-collapse: collapse;">Number of Courses Taken:</td>
+                <td style="border: 1px solid black; border-collapse: collapse;"><span th:text="${student.numberOfCourses}"/></td>
+            </tr>
+        </table>    
     </body>
 
 </html>

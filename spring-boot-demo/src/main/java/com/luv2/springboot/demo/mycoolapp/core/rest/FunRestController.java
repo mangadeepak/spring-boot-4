@@ -63,6 +63,7 @@ public class FunRestController {
                 .append("<BR>- Bind csv to view, show request param data, show model data - Refer welcome.html, helloWorld-form.html, helloWorld-result.html.")
                 .append("<BR>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; NOTE: in html if you use method='GET' then all params will be appended to URL and visible in browser. If you use method='POST' then params will not be visible in URL")
                 .append("<BR>- Binding form data to model - Refer StudentController.java")
+                .append("<BR>- Applying validation on field data - Refer StudentController.java")
                 .toString();
     }
     

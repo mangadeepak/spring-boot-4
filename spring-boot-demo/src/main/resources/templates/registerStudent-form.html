@@ -2,14 +2,95 @@
     <head>
         <title>Register Student</title>
         <link rel="stylesheet" th:href="@{/css/demo.css}"/>
+        <style>
+            .error {
+                color: red;
+            }
+        </style>
     </head>
     <body>
         <form th:action="@{/registerStudent}" method="POST" th:object="${student}">
-            First Name: <input type="text" th:field="*{firstName}" placeHolder="Enter first name"/>
-            <br>
-            Last Name : <input type="text" th:field="*{lastName}" placeHolder="Enter last name"/>
-            <br>
-            <button type="submit">Register</button>
+            <table>
+                <tr>
+                    <td>
+                        First Name*: 
+                    </td>
+                    <td>
+                        <input type="text" th:field="*{firstName}" placeHolder="Enter first name"/>
+                        <span th:if="${#fields.hasErrors('firstName')}"
+                              th:errors="*{firstName}"
+                              class="error">
+                        </span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Last Name*: 
+                    </td>
+                    <td>
+                        <input type="text" th:field="*{lastName}" placeHolder="Enter last name"/>
+                        <span th:if="${#fields.hasErrors('lastName')}"
+                              th:errors="*{lastName}"
+                              class="error">
+                        </span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Postal Code*: 
+                    </td>
+                    <td>
+                        <input type="text" th:field="*{postalCode}" placeHolder="Enter Postal Code"/>
+                        <span th:if="${#fields.hasErrors('postalCode')}"
+                              th:errors="*{postalCode}"
+                              class="error">
+                        </span>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Country: 
+                    </td>
+                    <td>
+                        <select th:field="*{country}">
+                            <option th:each="tmpCountry : ${countries}" th:value="${tmpCountry}" th:text="${tmpCountry}"></option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Favourite programming language: 
+                    </td>
+                    <td>
+                        <input type="radio" th:each = "tmpLanguage: ${languages}" th:field="*{favouriteProgrammingLanguage}" th:value="${tmpLanguage}" th:text="${tmpLanguage}"/>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Favourite Operating Systems: 
+                    </td>
+                    <td>
+                        <input type="checkbox" th:each = "tmpOS: ${operatingSystems}" th:field="*{operatingSystems}" th:value="${tmpOS}" th:text="${tmpOS}"/>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Number Of Courses Taken: 
+                    </td>
+                    <td>
+                        <input type="text" th:field="*{numberOfCourses}" placeholder="Enter number of courses taken"/>
+                        <span th:if="${#fields.hasErrors('numberOfCourses')}"
+                              th:errors="*{numberOfCourses}"
+                              class="error">
+                        </span>
+                    </td>
+                </tr>
+                <tr style="text-align: center;">
+                    <td colspan="2">
+                        <input type="submit" value="Submit"/>
+                    </td>
+                </tr>
+            </table>        
         </form>
     </body>
 </html>
